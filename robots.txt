@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anthonybritojaramillo77-sys.github.io/eleumaxstudio/sitemap.xml
+Sitemap: https://eleumax.github.io/sitemap.xml
