@@ -4,4 +4,4 @@ Sitio web de EleuMax Studio: arquitectura, diseño de interiores, visualización
 
 Publicado con GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
 
-Dirección: https://eleumax.github.io/
+Dirección: https://eleumaxstudio.github.io/
